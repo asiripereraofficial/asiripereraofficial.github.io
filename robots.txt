@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asiripereraofficial.github.io/sitemap.xml
