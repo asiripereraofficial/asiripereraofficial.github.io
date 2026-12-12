@@ -31,3 +31,6 @@ button,.cta{transition:transform .18s,box-shadow .24s,border-color .24s}button:h
 
 /* Original provider artwork is kept unaltered; fallback stays visible until image load. */
 .era-cover.era-real-cover{padding:0;background:#090b0a;display:block;border-radius:0;border:0;box-shadow:none}.era-cover.era-real-cover:before,.era-cover.era-real-cover:after{display:none}.era-cover.era-real-cover>*:not(.era-release-image){display:none}.era-release-image{width:100%;height:100%;object-fit:contain;display:block;border-radius:0}.era-release-actions{display:flex;flex-direction:column;gap:.4rem;min-width:0;margin:.3rem 0}.era-release-source{font-size:.8rem;overflow-wrap:anywhere}.era-release-toggle{font-size:.78rem}.era-release-embed iframe{border:0;width:100%;height:152px}.song .era-release-actions{max-width:550px}
+
+/* Attach image before lazy loading; retain decorative card on image failure. */
+.era-cover>.era-image-pending{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.era-artwork-source{font-size:.75rem;overflow-wrap:anywhere}.era-cover.era-real-cover{transition:box-shadow .25s,border-color .25s}.era-cover.era-real-cover:hover,.era-cover.era-real-cover:focus-visible{box-shadow:0 0 16px #a8f66c45}.era-cover.era-real-cover .era-release-image{object-fit:contain}
