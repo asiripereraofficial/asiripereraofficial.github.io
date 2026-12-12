@@ -5,3 +5,5 @@ Not approved for release. Main is untouched. This preview is deliberately noinde
 Second pass: corrected all song reference headings, deduplicated song source links, added static alternate-language song links and PNG manifest icons.
 
 Branding restoration: bilingual home pages restore the original intro wording with a native keyboard-accessible dialog, replay and reduced-motion support, eight existing official profile links, original-style title cards for all 26 entries, and the original tagline. Intro plays once per tab session, not on hash deep links. The portrait is an existing root asset; isolated Vercel review builds must copy asiri-portrait.jpg beside the v2 directory. Real release artwork is not asserted; title cards are explicitly labeled. Runtime review remains required.
+
+Restored original direct WhatsApp chat and prefilled draft on both home pages and song pages, separate from the WhatsApp channel. Floating button is hidden when the intro or player is open. Visitors send messages themselves. Device testing pending.
