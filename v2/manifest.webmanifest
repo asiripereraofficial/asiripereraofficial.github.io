@@ -1,0 +1,18 @@
+{
+  "id": "/v2/",
+  "name": "Asiri Perera — Artist Universe",
+  "short_name": "Asiri Perera",
+  "start_url": "/v2/en/",
+  "scope": "/v2/",
+  "display": "standalone",
+  "background_color": "#090d0a",
+  "theme_color": "#101510",
+  "icons": [
+    {
+      "src": "/v2/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
