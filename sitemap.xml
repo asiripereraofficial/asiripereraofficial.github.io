@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://asiripereraofficial.github.io/</loc></url>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://asiripereraofficial.github.io/</loc><image:image><image:loc>https://asiripereraofficial.github.io/asiri-portrait.jpg</image:loc></image:image></url>
+  <url><loc>https://asiripereraofficial.github.io/credits/</loc></url>
 </urlset>
