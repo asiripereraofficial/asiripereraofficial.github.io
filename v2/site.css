@@ -34,3 +34,15 @@ button,.cta{transition:transform .18s,box-shadow .24s,border-color .24s}button:h
 
 /* Attach image before lazy loading; retain decorative card on image failure. */
 .era-cover>.era-image-pending{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}.era-artwork-source{font-size:.75rem;overflow-wrap:anywhere}.era-cover.era-real-cover{transition:box-shadow .25s,border-color .25s}.era-cover.era-real-cover:hover,.era-cover.era-real-cover:focus-visible{box-shadow:0 0 16px #a8f66c45}.era-cover.era-real-cover .era-release-image{object-fit:contain}
+
+/* Keep the artwork, track identity and credits together at narrow widths. */
+#catalogue .tile[hidden]{display:none!important}
+#catalogue .era-cover{width:100%;flex:none}
+#catalogue .tile h3,.track-credits,#catalogue .tile p,.era-release-actions{overflow-wrap:anywhere;min-width:0}
+.track-credits summary{color:var(--lime,#b9f65c);cursor:pointer;padding:.35rem 0}
+.track-credits dt{font-size:.8rem;color:var(--gold,#e0c484)}
+.track-credits dd{margin:0 0 .65rem;font-size:.9rem}
+#catalogue .era-release-actions{margin:auto 0 0}
+#catalogue .tile .play{margin-top:0}
+#catalogue .tile button{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:480px){#catalogue .era-cover strong{font-size:clamp(.72rem,3.45vw,.95rem);line-height:1.15}#catalogue .era-cover-brand{display:none}#catalogue .tile h3{font-size:1rem}}
