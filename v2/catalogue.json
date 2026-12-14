@@ -2,287 +2,564 @@
   {
     "id": "numba-langa",
     "title": "Numba Langa",
-    "credit": "Yohani · Lyrics",
+    "credit": "Artist: Yohani · Lyrics: Asiri Perera · Composition: Yohani · Music producer: Pasan Liyanage · Director: Dilanjan Seneviratne",
     "source": "https://yohanimusic.com/lyrics/numba-langa",
     "sourceLabel": "Official lyric credits ↗",
     "lyrics": "https://yohanimusic.com/lyrics/numba-langa",
-    "video": "",
+    "video": "O2K-jgLjYgY",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=O2K-jgLjYgY",
+    "thumbnail": "https://i.ytimg.com/vi/O2K-jgLjYgY/hqdefault.jpg",
+    "roles": {
+      "artist": "Yohani",
+      "lyrics": "Asiri Perera",
+      "composition": "Yohani",
+      "production": "Pasan Liyanage",
+      "direction": "Dilanjan Seneviratne"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2024-02-14"
   },
   {
     "id": "kalu-kumara-nakathe",
     "title": "Kalu Kumara Nakathe",
-    "credit": "Yohani · Lyrics",
+    "credit": "Artist: Yohani · Lyrics: Asiri Perera · Composition: Yohani · Music producer: Pasan Liyanage · Director: Thisal Moragoda",
     "source": "https://www.youtube.com/watch?v=bptWuG5IDCA",
     "sourceLabel": "Official visualizer ↗",
     "lyrics": "",
     "video": "bptWuG5IDCA",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=bptWuG5IDCA",
+    "thumbnail": "https://i.ytimg.com/vi/bptWuG5IDCA/hqdefault.jpg",
+    "roles": {
+      "artist": "Yohani",
+      "lyrics": "Asiri Perera",
+      "composition": "Yohani",
+      "production": "Pasan Liyanage",
+      "direction": "Thisal Moragoda"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2026-06-26"
   },
   {
     "id": "medusa",
     "title": "Medusa",
-    "credit": "Yohani with Warunaah · Lyrics",
+    "credit": "Artist: Warunaah & Yohani · Lyrics: Asiri Perera · Composition: Warunaah · Music producer: 1st Chord Music Studio (Abhishek Geethadeva) · Director: Dilanjan Seneviratne",
     "source": "https://www.yohanimusic.com/music",
     "sourceLabel": "Official music catalogue ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/medusa-single/1674254223?i=1674254226",
-    "embed": "https://embed.music.apple.com/us/album/medusa-single/1674254223?i=1674254226"
+    "embed": "https://embed.music.apple.com/us/album/medusa-single/1674254223?i=1674254226",
+    "youtube": "https://www.youtube.com/watch?v=OQJoI71vAFE",
+    "thumbnail": "https://i.ytimg.com/vi/OQJoI71vAFE/hqdefault.jpg",
+    "roles": {
+      "artist": "Warunaah & Yohani",
+      "lyrics": "Asiri Perera",
+      "composition": "Warunaah",
+      "production": "1st Chord Music Studio (Abhishek Geethadeva)",
+      "direction": "Dilanjan Seneviratne"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2023-03-04"
   },
   {
     "id": "dedunna",
     "title": "Dedunna",
-    "credit": "Ama Jayasinghe ft. Asiri Perera · Featured artist / lyrics",
+    "credit": "Artist: Ama Jayasinghe feat. Asiri Perera · Lyrics: Asiri Perera · Melody: Ama Jayasinghe · Music producer: Mugunthen · Director: Charuka Dushyantha",
     "source": "https://decibel.lk/new-music-dedunna-%E0%B6%AF%E0%B7%9A%E0%B6%AF%E0%B7%94%E0%B6%B1%E0%B7%8A%E0%B6%B1-ama-jayasinghe-ft-asiri-perera-official-music-video/",
     "sourceLabel": "Music coverage ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/dedunna/1755469604?i=1755469607",
-    "embed": "https://embed.music.apple.com/us/album/dedunna/1755469604?i=1755469607"
+    "embed": "https://embed.music.apple.com/us/album/dedunna/1755469604?i=1755469607",
+    "youtube": "https://www.youtube.com/watch?v=lggsvri4D64",
+    "thumbnail": "https://i.ytimg.com/vi/lggsvri4D64/hqdefault.jpg",
+    "roles": {
+      "artist": "Ama Jayasinghe feat. Asiri Perera",
+      "lyrics": "Asiri Perera",
+      "melody": "Ama Jayasinghe",
+      "production": "Mugunthen",
+      "direction": "Charuka Dushyantha"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2024-07-05"
   },
   {
     "id": "numba-langa-remix",
     "title": "Numba Langa Remix",
-    "credit": "Yohani · Lyrics",
+    "credit": "Vocals: Yohani · Lyrics: Asiri Perera · Music producer: Pasan Liyanage",
     "source": "https://www.yohanimusic.com/music",
     "sourceLabel": "Official music catalogue ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/numba-langa-remix-single/1796453785",
-    "embed": "https://embed.music.apple.com/us/album/numba-langa-remix-single/1796453785"
+    "embed": "https://embed.music.apple.com/us/album/numba-langa-remix-single/1796453785",
+    "youtube": "https://www.youtube.com/watch?v=jPuDSa8zSRU",
+    "thumbnail": "https://i.ytimg.com/vi/jPuDSa8zSRU/hqdefault.jpg",
+    "roles": {
+      "vocals": "Yohani",
+      "lyrics": "Asiri Perera",
+      "production": "Pasan Liyanage"
+    },
+    "creditSource": "Yohani catalogue and YouTube release",
+    "released": "2025-02-21"
   },
   {
     "id": "alawantha-heenaye",
     "title": "Alawantha Heenaye",
-    "credit": "Artist release · 2025",
+    "credit": "Artist: Nisal Sathsara · Lyrics: Asiri Perera · Music: Raveen Tharuka · Melody: Raveen Tharuka · Director: Dew · Script: Nirod Kalukottage",
     "source": "https://music.apple.com/us/artist/asiri-perera/1641704148",
     "sourceLabel": "Apple Music ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/alawantha-heenaye/1837218794?i=1837218798",
-    "embed": "https://embed.music.apple.com/us/album/alawantha-heenaye/1837218794?i=1837218798"
+    "embed": "https://embed.music.apple.com/us/album/alawantha-heenaye/1837218794?i=1837218798",
+    "youtube": "https://www.youtube.com/watch?v=agv0GoBPc_Q",
+    "thumbnail": "https://i.ytimg.com/vi/agv0GoBPc_Q/hqdefault.jpg",
+    "roles": {
+      "artist": "Nisal Sathsara",
+      "lyrics": "Asiri Perera",
+      "music": "Raveen Tharuka",
+      "melody": "Raveen Tharuka",
+      "direction": "Dew",
+      "script": "Nirod Kalukottage"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2025-09-11"
   },
   {
     "id": "saankarika-prema-warjana",
     "title": "SAANKARIKA PREMA WARJANA",
-    "credit": "Malitha Viraj · Lyrics",
+    "credit": "Artist: Malitha Viraj · Lyrics: Asiri Perera · Music: Malitha Viraj · Melody: Malitha Viraj",
     "source": "https://www.youtube.com/watch?v=32s3yl_wx5s",
     "sourceLabel": "Official video credits ↗",
     "lyrics": "",
     "video": "32s3yl_wx5s",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=32s3yl_wx5s",
+    "thumbnail": "https://i.ytimg.com/vi/32s3yl_wx5s/hqdefault.jpg",
+    "roles": {
+      "artist": "Malitha Viraj",
+      "lyrics": "Asiri Perera",
+      "music": "Malitha Viraj",
+      "melody": "Malitha Viraj"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2023-11-17"
   },
   {
     "id": "boho-kal",
     "title": "Boho Kal",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Rahal Alwis · Lyrics: Asiri Perera · Music: Raveen Tharuka · Melody: Raveen Tharuka · Story: Asiri Perera · Director: Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=259z7FAYD_0",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/boho-kal/1895759172?i=6764387486",
-    "embed": "https://embed.music.apple.com/us/album/boho-kal/1895759172?i=6764387486"
+    "embed": "https://embed.music.apple.com/us/album/boho-kal/1895759172?i=6764387486",
+    "youtube": "https://www.youtube.com/watch?v=259z7FAYD_0",
+    "thumbnail": "https://i.ytimg.com/vi/259z7FAYD_0/hqdefault.jpg",
+    "roles": {
+      "vocals": "Rahal Alwis",
+      "lyrics": "Asiri Perera",
+      "music": "Raveen Tharuka",
+      "melody": "Raveen Tharuka",
+      "story": "Asiri Perera",
+      "direction": "Asiri Perera"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2026-05-01"
   },
   {
     "id": "kaath-kawuruwath",
     "title": "Kaath Kawuruwath",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Raveen Tharuka · Lyrics: Asiri Perera · Composition: Raveen Tharuka",
+    "source": "https://www.youtube.com/watch?v=YarRHnJce-8",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "YarRHnJce-8",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=YarRHnJce-8",
+    "thumbnail": "https://i.ytimg.com/vi/YarRHnJce-8/hqdefault.jpg",
+    "roles": {
+      "artist": "Raveen Tharuka",
+      "lyrics": "Asiri Perera",
+      "composition": "Raveen Tharuka"
+    },
+    "creditSource": "Artist catalogue and YouTube release",
+    "released": "2023-09-22"
   },
   {
     "id": "heethalata-danena",
     "title": "Heethalata Danena",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Raveen Tharuka · Lyrics: Asiri Perera · Composition: Raveen Tharuka",
+    "source": "https://www.youtube.com/watch?v=8ZSeDe3a5_Q",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "8ZSeDe3a5_Q",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=8ZSeDe3a5_Q",
+    "thumbnail": "https://i.ytimg.com/vi/8ZSeDe3a5_Q/hqdefault.jpg",
+    "roles": {
+      "artist": "Raveen Tharuka",
+      "lyrics": "Asiri Perera",
+      "composition": "Raveen Tharuka"
+    },
+    "creditSource": "Artist catalogue and YouTube release",
+    "released": "2023-08-25"
   },
   {
     "id": "sitha-kumatada-female-version",
     "title": "Sitha Kumatada - Female Version",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Jenny Kingsly · Lyrics: Asiri Perera · Music: Sathira G Samarakoon · Melody: Sathira G Samarakoon · Story: Asiri Perera · Script: Sathira G Samarakoon · Director: Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=bjkxpuaTsa8",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/sitha-kumatada-female-version/1886753387?i=1886753388",
-    "embed": "https://embed.music.apple.com/us/album/sitha-kumatada-female-version/1886753387?i=1886753388"
+    "embed": "https://embed.music.apple.com/us/album/sitha-kumatada-female-version/1886753387?i=1886753388",
+    "youtube": "https://www.youtube.com/watch?v=bjkxpuaTsa8",
+    "thumbnail": "https://i.ytimg.com/vi/bjkxpuaTsa8/hqdefault.jpg",
+    "roles": {
+      "artist": "Jenny Kingsly",
+      "lyrics": "Asiri Perera",
+      "music": "Sathira G Samarakoon",
+      "melody": "Sathira G Samarakoon",
+      "story": "Asiri Perera",
+      "script": "Sathira G Samarakoon",
+      "direction": "Asiri Perera"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2026-04-01"
   },
   {
     "id": "kaarthuwakadi-sinna-wee",
     "title": "Kaarthuwakadi Sinna Wee",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Malindu Chathuranga · Lyrics: Asiri Perera · Composition: Malindu Chathuranga",
+    "source": "https://www.youtube.com/watch?v=NRnOG6X1I3k",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "NRnOG6X1I3k",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=NRnOG6X1I3k",
+    "thumbnail": "https://i.ytimg.com/vi/NRnOG6X1I3k/hqdefault.jpg",
+    "roles": {
+      "artist": "Malindu Chathuranga",
+      "lyrics": "Asiri Perera",
+      "composition": "Malindu Chathuranga"
+    },
+    "creditSource": "Artist catalogue and YouTube release",
+    "released": "2023-09-22"
   },
   {
     "id": "aaley-gaayana",
     "title": "Aaley Gaayana",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Arnelie Ruston · Lyrics: Asiri Perera · Music: Sathira G Samarakoon · Melody: Sathira G Samarakoon · Story: Asiri Perera · Script: Asiri Perera · Director: Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=tsSDpZ7fyps",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/aaley-gaayana/6771024260?i=6771024261",
-    "embed": "https://embed.music.apple.com/us/album/aaley-gaayana/6771024260?i=6771024261"
+    "embed": "https://embed.music.apple.com/us/album/aaley-gaayana/6771024260?i=6771024261",
+    "youtube": "https://www.youtube.com/watch?v=tsSDpZ7fyps",
+    "thumbnail": "https://i.ytimg.com/vi/tsSDpZ7fyps/hqdefault.jpg",
+    "roles": {
+      "artist": "Arnelie Ruston",
+      "lyrics": "Asiri Perera",
+      "music": "Sathira G Samarakoon",
+      "melody": "Sathira G Samarakoon",
+      "story": "Asiri Perera",
+      "script": "Asiri Perera",
+      "direction": "Asiri Perera"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2026-05-21"
   },
   {
     "id": "magaharee-etha",
     "title": "Magaharee Etha",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Sathira G Samarakoon · Backing vocals: Venuri Ranathunga · Lyrics: Asiri Perera · Composition: Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=RXP-s-DyPxc",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/magaharee-etha-single/1820233724",
-    "embed": "https://embed.music.apple.com/us/album/magaharee-etha-single/1820233724"
+    "embed": "https://embed.music.apple.com/us/album/magaharee-etha-single/1820233724",
+    "youtube": "https://www.youtube.com/watch?v=RXP-s-DyPxc",
+    "thumbnail": "https://i.ytimg.com/vi/RXP-s-DyPxc/hqdefault.jpg",
+    "roles": {
+      "vocals": "Sathira G Samarakoon",
+      "backing": "Venuri Ranathunga",
+      "lyrics": "Asiri Perera",
+      "composition": "Asiri Perera"
+    },
+    "creditSource": "Artist catalogue and YouTube release",
+    "released": "2025-06-13"
   },
   {
     "id": "nuba-badinawa",
-    "title": "Nuba Badinawa",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "title": "Nuba Bandinawa",
+    "credit": "Vocals: Venuri Ranathunga · Lyrics: Asiri Perera · Music: Sathira G Samarakoon · Melody: Sathira G Samarakoon · Story: Asiri Perera · Script: Asiri Perera · Director: Sathira G Samarakoon",
+    "source": "https://www.youtube.com/watch?v=SjqYtphXuYE",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/nuba-badinawa/1832787059?i=1832787060",
-    "embed": "https://embed.music.apple.com/us/album/nuba-badinawa/1832787059?i=1832787060"
+    "embed": "https://embed.music.apple.com/us/album/nuba-badinawa/1832787059?i=1832787060",
+    "youtube": "https://www.youtube.com/watch?v=SjqYtphXuYE",
+    "thumbnail": "https://i.ytimg.com/vi/SjqYtphXuYE/hqdefault.jpg",
+    "roles": {
+      "vocals": "Venuri Ranathunga",
+      "lyrics": "Asiri Perera",
+      "music": "Sathira G Samarakoon",
+      "melody": "Sathira G Samarakoon",
+      "story": "Asiri Perera",
+      "script": "Asiri Perera",
+      "direction": "Sathira G Samarakoon"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2025-08-19"
   },
   {
     "id": "premayak-thibuna",
     "title": "Premayak Thibuna",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Shehara Sandaruwan · Lyrics: Asiri Perera · Music: Nimesh Kulasinghe · Melody: Raveen Tharuka · Director: Jo Dissanayake",
+    "source": "https://www.youtube.com/watch?v=1H_ekuD9e1c",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/premayak-thibuna/1811201590?i=1811201591",
-    "embed": "https://embed.music.apple.com/us/album/premayak-thibuna/1811201590?i=1811201591"
+    "embed": "https://embed.music.apple.com/us/album/premayak-thibuna/1811201590?i=1811201591",
+    "youtube": "https://www.youtube.com/watch?v=1H_ekuD9e1c",
+    "thumbnail": "https://i.ytimg.com/vi/1H_ekuD9e1c/hqdefault.jpg",
+    "roles": {
+      "artist": "Shehara Sandaruwan",
+      "lyrics": "Asiri Perera",
+      "music": "Nimesh Kulasinghe",
+      "melody": "Raveen Tharuka",
+      "direction": "Jo Dissanayake"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2025-05-02"
   },
   {
     "id": "anduru-maane",
     "title": "Anduru Maane",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Thushara Wedage · Lyrics: Asiri Perera · Melody: Thushara Wedage · Music: Thushara Wedage · Story: Asiri Perera · Director: Dilki Abeykoon",
+    "source": "https://www.youtube.com/watch?v=XiVqJH7iroU",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/anduru-maane/1794610274?i=1794610276",
-    "embed": "https://embed.music.apple.com/us/album/anduru-maane/1794610274?i=1794610276"
+    "embed": "https://embed.music.apple.com/us/album/anduru-maane/1794610274?i=1794610276",
+    "youtube": "https://www.youtube.com/watch?v=XiVqJH7iroU",
+    "thumbnail": "https://i.ytimg.com/vi/XiVqJH7iroU/hqdefault.jpg",
+    "roles": {
+      "vocals": "Thushara Wedage",
+      "lyrics": "Asiri Perera",
+      "melody": "Thushara Wedage",
+      "music": "Thushara Wedage",
+      "story": "Asiri Perera",
+      "direction": "Dilki Abeykoon"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2025-02-28"
   },
   {
     "id": "thani-pethumak",
     "title": "Thani Pethumak",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Punsala Prabhashani · Lyrics: Asiri Perera · Script: Asiri Perera · Story: Asiri Perera · Music: Suwahas Dineth · Melody: Suwahas Dineth · Director: Thimira N Bandara",
+    "source": "https://www.youtube.com/watch?v=yZL7LKTlcBE",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "yZL7LKTlcBE",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=yZL7LKTlcBE",
+    "thumbnail": "https://i.ytimg.com/vi/yZL7LKTlcBE/hqdefault.jpg",
+    "roles": {
+      "vocals": "Punsala Prabhashani",
+      "lyrics": "Asiri Perera",
+      "script": "Asiri Perera",
+      "story": "Asiri Perera",
+      "music": "Suwahas Dineth",
+      "melody": "Suwahas Dineth",
+      "direction": "Thimira N Bandara"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2026-10-02"
   },
   {
     "id": "lihiniyan",
     "title": "Lihiniyan",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Malitha Viraj · Lyrics: Asiri Perera · Music: Malitha Viraj · Melody: Malitha Viraj",
+    "source": "https://www.youtube.com/watch?v=tqiH46z6y5c",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "tqiH46z6y5c",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=tqiH46z6y5c",
+    "thumbnail": "https://i.ytimg.com/vi/tqiH46z6y5c/hqdefault.jpg",
+    "roles": {
+      "artist": "Malitha Viraj",
+      "lyrics": "Asiri Perera",
+      "music": "Malitha Viraj",
+      "melody": "Malitha Viraj"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2023-07-31"
   },
   {
     "id": "nikmune",
     "title": "Nikmune",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Asiri Perera feat. The NL · Lyrics: Asiri Perera · Rap lyrics: Navindu Lakshan · Melody: Raveen Tharuka · Music: Sathira G Samarakoon",
+    "source": "https://www.youtube.com/watch?v=Clyd8sFWuv4",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/nikmune/1759236534?i=1759236538",
-    "embed": "https://embed.music.apple.com/us/album/nikmune/1759236534?i=1759236538"
+    "embed": "https://embed.music.apple.com/us/album/nikmune/1759236534?i=1759236538",
+    "youtube": "https://www.youtube.com/watch?v=Clyd8sFWuv4",
+    "thumbnail": "https://i.ytimg.com/vi/Clyd8sFWuv4/hqdefault.jpg",
+    "roles": {
+      "vocals": "Asiri Perera feat. The NL",
+      "lyrics": "Asiri Perera",
+      "rap": "Navindu Lakshan",
+      "melody": "Raveen Tharuka",
+      "music": "Sathira G Samarakoon"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2024-06-28"
   },
   {
     "id": "nokiyu-premaya",
     "title": "Nokiyu Premaya",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Kazpar Ranwalage · Backing vocals: Venuri Ranathunga · Lyrics: Asiri Perera · Composition: Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=-nhVzCNx3YU",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
     "video": "",
     "apple": "https://music.apple.com/us/album/nokiyu-premaya/1820233019?i=1820233501",
-    "embed": "https://embed.music.apple.com/us/album/nokiyu-premaya/1820233019?i=1820233501"
+    "embed": "https://embed.music.apple.com/us/album/nokiyu-premaya/1820233019?i=1820233501",
+    "youtube": "https://www.youtube.com/watch?v=-nhVzCNx3YU",
+    "thumbnail": "https://i.ytimg.com/vi/-nhVzCNx3YU/hqdefault.jpg",
+    "roles": {
+      "artist": "Kazpar Ranwalage",
+      "backing": "Venuri Ranathunga",
+      "lyrics": "Asiri Perera",
+      "composition": "Asiri Perera"
+    },
+    "creditSource": "Artist catalogue and YouTube release",
+    "released": "2025-06-13"
   },
   {
     "id": "reyak-wiliweda",
     "title": "Reyak Wiliweda",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Asiri Perera · Lyrics: Idigasmulle Chandrajothi Thero & Harindika De Silva · Melody: Waruna Gunathilake (Warunaah) · Music: Waruna Gunathilake (Warunaah) · Composition: Mugunthan S",
+    "source": "https://www.youtube.com/watch?v=UIhouAur2hI",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "UIhouAur2hI",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=UIhouAur2hI",
+    "thumbnail": "https://i.ytimg.com/vi/UIhouAur2hI/hqdefault.jpg",
+    "roles": {
+      "artist": "Asiri Perera",
+      "lyrics": "Idigasmulle Chandrajothi Thero & Harindika De Silva",
+      "melody": "Waruna Gunathilake (Warunaah)",
+      "music": "Waruna Gunathilake (Warunaah)",
+      "composition": "Mugunthan S"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2022-12-27"
   },
   {
     "id": "rasthiyaadu-hith",
     "title": "RASTHIYAADU HITH",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Asiri Perera feat. Hirushi Himaya · Composition: Asiri Perera · Lyrics: Posa (Vishva Kannangara)",
+    "source": "https://www.youtube.com/watch?v=gRDVPSqXKek",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "gRDVPSqXKek",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=gRDVPSqXKek",
+    "thumbnail": "https://i.ytimg.com/vi/gRDVPSqXKek/hqdefault.jpg",
+    "roles": {
+      "artist": "Asiri Perera feat. Hirushi Himaya",
+      "composition": "Asiri Perera",
+      "lyrics": "Posa (Vishva Kannangara)"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2022-03-12"
   },
   {
     "id": "gajaman",
     "title": "Gajaman",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Artist: Asiri Perera · Music: Tharindu Damsara · Lyrics: Ruhunuketha Dhammadeva Thero",
+    "source": "https://www.youtube.com/watch?v=RsNgzwWo20o",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "RsNgzwWo20o",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=RsNgzwWo20o",
+    "thumbnail": "https://i.ytimg.com/vi/RsNgzwWo20o/hqdefault.jpg",
+    "roles": {
+      "artist": "Asiri Perera",
+      "music": "Tharindu Damsara",
+      "lyrics": "Ruhunuketha Dhammadeva Thero"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2021-07-23"
   },
   {
     "id": "nuwara-ahasata",
     "title": "Nuwara Ahasata",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "credit": "Vocals: Asiri Perera · Lyrics: Shanish Shrimal · Melody: Asiri Perera · Music producer: Mugunthen Shamy",
+    "source": "https://www.youtube.com/watch?v=sfk-V2TiYDk",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "sfk-V2TiYDk",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=sfk-V2TiYDk",
+    "thumbnail": "https://i.ytimg.com/vi/sfk-V2TiYDk/hqdefault.jpg",
+    "roles": {
+      "vocals": "Asiri Perera",
+      "lyrics": "Shanish Shrimal",
+      "melody": "Asiri Perera",
+      "production": "Mugunthen Shamy"
+    },
+    "creditSource": "YouTube",
+    "videoPublished": "2023-02-16"
   },
   {
     "id": "heena-sarasana-tharukawaka",
-    "title": "Heena sarasana Tharukawaka",
-    "credit": "",
-    "source": "",
-    "sourceLabel": "",
+    "title": "Heena Sarasana Tharukawaka",
+    "credit": "Artist: Raveen Tharuka & Asiri Perera · Composer (YouTube listing): Asiri Perera",
+    "source": "https://www.youtube.com/watch?v=p-KdbL9og1Y",
+    "sourceLabel": "YouTube ↗",
     "lyrics": "",
-    "video": "",
+    "video": "p-KdbL9og1Y",
     "apple": "",
-    "embed": ""
+    "embed": "",
+    "youtube": "https://www.youtube.com/watch?v=p-KdbL9og1Y",
+    "thumbnail": "https://i.ytimg.com/vi/p-KdbL9og1Y/hqdefault.jpg",
+    "roles": {
+      "artist": "Raveen Tharuka & Asiri Perera",
+      "metadata": "Asiri Perera"
+    },
+    "creditSource": "YouTube",
+    "released": "2023-09-22"
   }
 ]
