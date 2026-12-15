@@ -46,3 +46,14 @@ button,.cta{transition:transform .18s,box-shadow .24s,border-color .24s}button:h
 #catalogue .tile .play{margin-top:0}
 #catalogue .tile button{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:480px){#catalogue .era-cover strong{font-size:clamp(.72rem,3.45vw,.95rem);line-height:1.15}#catalogue .era-cover-brand{display:none}#catalogue .tile h3{font-size:1rem}}
+
+/* Featured videos, independent of catalogue filtering */
+.release-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.release-link{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;border:1px solid #354638;background:var(--surface);border-radius:12px}
+.release-link:hover,.release-link:focus-visible{border-color:var(--green)}
+.release-link img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.release-link span{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:.35rem;padding:1rem;overflow-wrap:anywhere}
+.release-link strong{color:var(--gold);font-size:1.15rem;line-height:1.25}
+.release-link small{color:var(--text);line-height:1.45}
+.release-link b{font-size:.85rem;margin-top:auto;padding-top:.35rem}
+@media(max-width:720px){.release-list{grid-template-columns:1fr}.release-link{flex-direction:row;align-items:center}.release-link img{width:35%;align-self:stretch;min-height:100px;aspect-ratio:auto}.release-link span{padding:.75rem;min-width:0}.release-link strong{font-size:1.05rem}}
