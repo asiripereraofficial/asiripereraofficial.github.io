@@ -23,7 +23,15 @@ function renderTrack(d){
   for(const [key,value] of Object.entries(d.roles))row(labels[key][si?1:0],value);
   row(d.released?(si?'නිකුතුව':'Release date'):(si?'වීඩියෝව පළ කළ දිනය':'Video published'),d.released||d.videoPublished);
   if(d.creditSource.startsWith('Artist'))row(si?'ගී පද හා තනුව':'Writing credits',si?'ශිල්පියාගේ ගීත ලැයිස්තුව':'Artist-supplied catalogue');
-  summary.replaceWith(credits);
+  // Keep indexable song summaries and progressively enhance their static credit list.
+  const fallbackHeading=Array.from(page.querySelectorAll('h2')).find(h=>(h.textContent==='Song credits'||h.textContent==='නිර්මාණ දායකත්වයන්')&&h.nextElementSibling?.tagName==='DL');
+  if(fallbackHeading){
+    const fallback=fallbackHeading.nextElementSibling;
+    const link=fallback.querySelector('a[href="/"]');
+    const lyricTerm=Array.from(credits.querySelectorAll('dt')).find(dt=>dt.textContent===labels.lyrics[si?1:0]);
+    if(link&&lyricTerm?.nextElementSibling&&d.roles.lyrics==='Asiri Perera')lyricTerm.nextElementSibling.replaceChildren(link.cloneNode(true));
+    fallback.replaceWith(credits);
+  }else if(summary){summary.replaceWith(credits);}
   page.querySelectorAll('p').forEach(p=>{if(/Detailed credits and dates|සවිස්තර දායකත්වය/.test(p.textContent))p.remove()});
   if(!page.querySelector('[data-play-id]')){
     const b=document.createElement('button');b.type='button';b.className='play';b.dataset.playId=d.id;b.textContent=si?'සවන් දෙන්න':'Listen';credits.after(b);
